@@ -1,0 +1,64 @@
+{
+  "n_features": 121,
+  "n_normal_fit": 67343,
+  "n_test": 22544,
+  "n_test_normal": 9711,
+  "n_test_attack": 12833,
+  "n_centroids": 13,
+  "mahalanobis_reference": "all Normal training rows",
+  "metrics": {
+    "euclidean": {
+      "median_normal": 0.7799535284073406,
+      "median_attack": 4.959385178765557,
+      "median_ratio": 6.35856496334158,
+      "min": 0.26083298705475183,
+      "max": 180.60129399751992,
+      "plot_main_xmax": 9.474784207909268,
+      "outside_main_view_normal": 116,
+      "outside_main_view_attack": 1012
+    },
+    "mahalanobis": {
+      "median_normal": 1.9670334510298817,
+      "median_attack": 23.277843260543957,
+      "median_ratio": 11.833984444116266,
+      "min": 1.0434848636838367,
+      "max": 264.3410441050849,
+      "plot_main_xmax": 38.078380199715056,
+      "outside_main_view_normal": 38,
+      "outside_main_view_attack": 1090
+    }
+  },
+  "figure_zoom_quantile": 0.95,
+  "score_source": "recomputed from current 13 K-Means centers and current Normal training covariance",
+  "saved_euclidean_note": "Existing data/processed Euclidean scores match the former k=8 model, not the current k=13 centers. Pipeline files were not overwritten.",
+  "covariance_rank": 71,
+  "saved_score_max_abs_error": {
+    "euclidean_train": 155.55660477919866,
+    "mahalanobis_train": 6.693312570860144e-11,
+    "euclidean_test": 156.13439210382876,
+    "mahalanobis_test": 2.6929569685307797e-12
+  },
+  "mahalanobis_illustration": {
+    "covariance": [
+      [
+        4.0,
+        3.2
+      ],
+      [
+        3.2,
+        4.0
+      ]
+    ],
+    "point_A": [
+      2.5,
+      2.5
+    ],
+    "point_B": [
+      2.5,
+      -2.5
+    ],
+    "euclidean_both": 3.5355339059327378,
+    "mahalanobis_A": 1.3176156917368247,
+    "mahalanobis_B": 3.9528470752104745
+  }
+}

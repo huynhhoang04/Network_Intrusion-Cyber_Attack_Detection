@@ -7,3 +7,5 @@ data/raw/
 data/processed/
 reports/figures/*.png
 *.part
+# Tài liệu môn học (slide bài giảng) — không commit
+materials/
