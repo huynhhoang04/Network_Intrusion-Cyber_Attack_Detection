@@ -1,0 +1,85 @@
+{
+  "test_size": 22544,
+  "normal_test": 9711,
+  "attack_test": 12833,
+  "chi2_df": 121,
+  "kmeans_k": 13,
+  "thresholds_selected_using_test": false,
+  "models": {
+    "euc_p95": {
+      "method": "Euclidean (p95)",
+      "threshold": 4.972348601556498,
+      "precision": 0.8956534050686678,
+      "recall": 0.49294786877581237,
+      "f1": 0.6359067149175713,
+      "AP": 0.8873506056759393,
+      "FPR": 0.07589331685717228,
+      "confusion_matrix": [
+        [
+          8974,
+          737
+        ],
+        [
+          6507,
+          6326
+        ]
+      ],
+      "TN": 8974,
+      "FP": 737,
+      "FN": 6507,
+      "TP": 6326,
+      "predicted_attack": 7063,
+      "train_normal_exceedance": 0.050012621950314064
+    },
+    "mah_p95": {
+      "method": "Mahalanobis (p95)",
+      "threshold": 14.732872732825665,
+      "precision": 0.9370071841598038,
+      "recall": 0.8333982700849373,
+      "f1": 0.8821709902255949,
+      "AP": 0.9616168020161785,
+      "FPR": 0.07403974873854392,
+      "confusion_matrix": [
+        [
+          8992,
+          719
+        ],
+        [
+          2138,
+          10695
+        ]
+      ],
+      "TN": 8992,
+      "FP": 719,
+      "FN": 2138,
+      "TP": 10695,
+      "predicted_attack": 11414,
+      "train_normal_exceedance": 0.050012621950314064
+    },
+    "mah_chi2": {
+      "method": "Mahalanobis (\u03c7\u00b2)",
+      "threshold": 12.152099808832135,
+      "precision": 0.9234186065641194,
+      "recall": 0.8747759682069665,
+      "f1": 0.8984393757503001,
+      "AP": 0.9616168020161785,
+      "FPR": 0.09587066213572237,
+      "confusion_matrix": [
+        [
+          8780,
+          931
+        ],
+        [
+          1607,
+          11226
+        ]
+      ],
+      "TN": 8780,
+      "FP": 931,
+      "FN": 1607,
+      "TP": 11226,
+      "predicted_attack": 12157,
+      "train_normal_exceedance": 0.08651233238792451
+    }
+  }
+}
